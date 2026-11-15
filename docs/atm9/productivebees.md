@@ -154,7 +154,9 @@ While using a normal **fishing rod**, there is a chance for a **Water Bee** to c
 
 ![](img/pb_waterbee.png){.center width='500px' height='500px'}
 
-### Genes When Breeding
+### Genes When Breeding 
+
+(In ATM10/1.21+, both parents have to have the same genes for the child to get the same genes)
 
 When breeding, you must know how genes are assigned to a child bee.
 
@@ -170,5 +172,13 @@ In the image below the "maxed" gene levels of the **Main** bee (Weather toleranc
 	If the main bee has **Productivity: Medium**, and the 2nd bee has **Productivity: Very High**, the baby will have a chance to have either Medium (the minimum the main bee has), High, or Very High.
 
 You will *never* get a child bee that has genes of a lower level than the main bee. That's why I recommend maxing out the 1st bee so it can be used as the main one for breeding.
+
+#### Optional Step
+
+If you want to import Child bees into the **BaBee Incubator** via **Pipez**, you can use the following NBT tag with a whitelist. For exporting Adult bees, you use the same tag with a blacklist.
+
+- Item: `productivebees:bee_cage`
+
+- NBT: `{"minecraft:custom_data":{Age:-24000}}`
 
 > Productive Bees | [CurseForge](https://legacy.curseforge.com/minecraft/mc-mods/productivebees)

@@ -1,83 +1,104 @@
 ---
 title: All The Team
-description: Current Team Members!
+description: ATM Team Members!
 ---
 
 # All The Team
 
-<!--- ALL TEAM LIST CHANGES MUST BE PROOFREAD BY AN ADMIN --->
+---
+
+#### Admin (Owner)
+
+- `Whatthedrunk`
 
 ---
 
-#### Owner
+#### ATM Core
 
-- `WhatTheDrunk`
+- `oly2o6`
+- `thevortex`
 
 ---
 
-#### Admins
+#### All The Devs
 
-- `oly2o6` (**Second In Command**)
+- `LobsterJonn`
 - `Mitchell52`
 - `MutantGumdrop`
-- `thevortex`
-- `Ki-Tan`
+- `Uncandango`
+
+---
+
+#### Discord Management
+
+- `Jonh09`
+- `Shiny`
 
 ---
 
 #### Modpack Team
 
 - `Arochio`
-- `Bathsalts`
-- `DJNifos`
+- `DivineFinal`
 - `Drack.ion`
 - `Jebraltar`
+- `Ki-Tan`
 - `LobsterJonn`
-- `Nyxane`
-- `pr0saic`
-- `radiomike12`
-- `Satherov`
+- `phrost`
+- `PrincessStellar`
+- `Rosary`
 - `Toblerone0508`
 - `ToshibaMicrowave`
-- `Uncandango`
 
 ---
 
-#### Moderation Team
+#### Moderator
 
-- `Bored`
+- `GREENG1ANT`
 - `Helix_Ranmaru`
-- `Jonh09`
-- `Klonoa`
+- `Joey`
 - `RadzRatz`
-- `Shiny`
+
+---
+
+#### All The Helper
+
+- `pr0saic`
 - `SlackerNet>XI<`
 - `Ultramega`
 
 ---
 
-#### Former - Retired
+#### Former Team
 
 - `0mega420`
 - `Alekthefirst`
-- `AlfredGG` | **(Former QuestDev)**
+- `AlfredGG`
+- `Bathsalts`
 - `BeeJnugggets`
-- `Billy`
+- `Billbertking`
+- `Bored`
 - `Dijkstra`
+- `DJNifos`
 - `Draxial`
 - `EnigmaQuip`
 - `KJM`
+- `Klonoa`
 - `KyBeeS`
 - `Maddy`
+- `micrwvae`
+- `Nyxane`
 - `Phantom`
+- `radiomike12`
+- `Satherov`
 - `screret`
 - `Seg`
 - `Thunder_Nova the Pun_isher`
 - `uʍopǝpᴉsdn`
 - `Yumi`
-- `wva`
-- `ZephyrWindSpirit 🐉`
+- `ZephyrWindSpirit`
 
+  
 ---
 
-> Current as of (11/20/2024)
+> Current as of (06 November 2026)

@@ -78,7 +78,9 @@ plugins:
       strict: true
   - meta-descriptions
   - tags
-  - mkdocs-video
+  - mkdocs-video:
+      video_autoplay: false
+      video_loop: false
   - markmap
   - git-revision-date-localized:
       type: timeago
@@ -86,6 +88,12 @@ plugins:
       fallback_to_build_date: false
       strict: !ENV [ ENABLE_STRICT_GIT_REVISION_DATE, false ]
       enabled: !ENV [ ENABLE_GIT_REVISION_DATE, false ]
+  # - document-dates:
+  #     position: bottom
+  #     type: timeago
+  #     show_author: false
+  #     exclude:
+  #       - 'site/*'
   - minify:
       minify_html: !ENV [ ENABLE_MINIFY, false ]
       minify_js: !ENV [ ENABLE_MINIFY, false ]
