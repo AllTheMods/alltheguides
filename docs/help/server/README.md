@@ -171,7 +171,12 @@ Updating ATM servers is pretty simple. There's 3 ways you can accomplish this.
 
 ### **Manually** (2 methods)
 
-1. Backup any modified configs or kubejs scripts, _if any_, to be replaced later.
+???+ Danger "Make sure to check which Kube you're using!"
+    - Minecraft version __<1.21.1__ uses **KubeJS** (ATM10 and earlier packs).
+
+    - Minecraft version __26.1.2+__ uses **KubeGroovy** (ATM11 and later).
+
+1. Backup any modified configs or Kube scripts, _if any_, to be replaced later.
     - Download **Server Files** from **[CurseForge](https://legacy.curseforge.com/members/atmteam/projects)**
     - Delete `kubejs`, `defaultconfigs`, `mods`, and `config` folder from the old installation.
     - If server forge version is different, delete `libraries` folder, and copy over new `startserver.bat/sh`, & `neoforge-installer.jar` _if exists_.
@@ -181,7 +186,7 @@ Updating ATM servers is pretty simple. There's 3 ways you can accomplish this.
     - Extract **Server Files** to a new folder.
     - Copy `world`, `local` folder, `server.properties`, & `eula.txt` to new server folder.
     - If `journeymap` folder exist, copy over aswell.
-    - _Copy over any modified server configs/kubejs scripts_
+    - _Copy over any modified server configs/kube scripts_
 
 ---
 
